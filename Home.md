@@ -7,8 +7,8 @@ L'idea si basa principalmente sulla sopravvivenza senza una vera condizione per 
 Gli obbiettivi principali del progetto sono mostrare la mia dimestichezza con il linguaggio Java e cio che e ho appreso durante il corso.
 
 ## Indice della wiki
-- [Funzionalità Implementate](url)
-- [Responsabilità delle Classi](url)
-- [Organizzazione dei Dati e Persistenza](url)
-- [Meccanismi di Estensione](url)
-- [Dichiarazione sull'uso di Strumenti di AI](url)
+- [Funzionalità Implementate](Funzionalità)
+- [Responsabilità delle Classi](Responsabilità)
+- [Organizzazione dei Dati e Persistenza](Persistenza)
+- [Meccanismi di Estensione](Estensione)
+- [Dichiarazione sull'uso di Strumenti di AI](Dichiarazione AI)
