@@ -18,7 +18,7 @@ Il progetto segue una netta separazione tra la logica di business e l'interfacci
 *   **`Item` (Classe Astratta)**:  
     La radice di tutti gli oggetti collezionabili nel gioco. Definisce la proprietà fondamentale del nome dell'oggetto.
 *   **`Inventory`**:  
-    Gestisce la collezione di oggetti (`Item`) posseduti da un personaggio. Offre metodi per aggiungere, rimuovere e filtrare gli oggetti per tipologia specifica
+    Gestisce la collezione di oggetti (`Item`) posseduti da un personaggio. Offre metodi per aggiungere, rimuovere e filtrare gli oggetti per tipologia specifica.
 *   **`LootTable`**:  
     Rappresenta la loot table di un nemico. Ha la responsabilità di associare probabilità percentuali di rilascio ai vari oggetti ed eseguire il calcolo del loot casuale alla morte del mostro.
 
@@ -38,6 +38,6 @@ Il design del modello è stato progettato tenendo in forte considerazione i prin
 - **Liskov Substitution Principle (LSP)**:  
     Qualsiasi sottoclasse può sostituire in modo trasparente la classe padre. Ad esempio, il `BattleManager` lavora con l'astrazione `Hero`, il che significa che `Warrior` e `Mage` possono essere scambiati liberamente senza alterare o rompere il comportamento del gioco.
 - **Interface Segregation Principle (ISP)**:  
-    I contratti comportamentali sono stati suddivisi in interfacce specifiche. Invece di creare un'unica grande interfaccia per tutte le entità, sono state definite `Playable` e `NonPlayable` assicurando che le classi implementino solo i metodi strettamente necessari al loro ruolo.
+    I contratti comportamentali sono stati suddivisi in interfacce specifiche. Invece di creare un'unica grande interfaccia per tutte le entità, sono state definite `Playable` e `NonPlayable`, assicurando che le classi implementino solo i metodi strettamente necessari al loro ruolo.
 - **Dependency Inversion Principle (DIP)**:  
     I moduli di alto livello non dipendono dai dettagli di basso livello, ma dipendono dalle astrazioni. Il motore di combattimento (`BattleManager`) dipende da `Hero` ed `Enemy` (classi astratte) e non dai dettagli concreti di `Warrior` o `Zombie`.
