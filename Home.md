@@ -11,4 +11,4 @@ Gli obbiettivi principali del progetto sono mostrare la mia dimestichezza con il
 - [Responsabilità delle Classi](Responsabilità)
 - [Organizzazione dei Dati e Persistenza](Persistenza)
 - [Meccanismi di Estensione](Estensione)
-- [Dichiarazione sull'uso di Strumenti di AI](Dichiarazione AI)
+- [Dichiarazione sull'uso di Strumenti di AI](Dichiarazione_AI)
