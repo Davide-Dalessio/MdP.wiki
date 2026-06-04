@@ -1,10 +1,9 @@
 # Wiki
-Questa wiki documenta i dettagli tecnici, le scelte architetturali e i dettagli dell'implementazione del progetto.
+
+Questa Wiki documenta i dettagli tecnici, le scelte architetturali e i dettagli dell'implementazione del progetto.
 
 ## Descrizione
-Il gioco implementato e un RPG che si focalizza sul combattimento.
-L'idea si basa principalmente sulla sopravvivenza senza una vera condizione per la vittoria.
-Gli obbiettivi principali del progetto sono mostrare la mia dimestichezza con il linguaggio Java e cio che e ho appreso durante il corso.
+Il gioco implementato è un RPG che si focalizza sul combattimento. L'idea si basa principalmente sulla sopravvivenza senza una vera condizione per la vittoria. Gli obiettivi principali del progetto sono mostrare la mia dimestichezza con il linguaggio Java e ciò che ho appreso durante il corso.
 
 ## Indice della wiki
 - [Funzionalità Implementate](Funzionalità)
